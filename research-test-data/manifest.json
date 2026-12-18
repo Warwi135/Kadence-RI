@@ -1,0 +1,151 @@
+[
+  {
+    "file": "01-kemiskinan-ketahanan-ekonomi.pdf",
+    "title": "Kemiskinan dan Ketahanan Ekonomi di Indonesia",
+    "industry": "Sosial ekonomi",
+    "year": 2023,
+    "methodology": "Assessment kemiskinan dan ketahanan ekonomi",
+    "tags": [
+      "kemiskinan",
+      "ketahanan ekonomi",
+      "pekerjaan",
+      "perlindungan sosial",
+      "test-research-2026"
+    ]
+  },
+  {
+    "file": "02-iklim-pembangunan.pdf",
+    "title": "Iklim dan Jalur Pembangunan Indonesia",
+    "industry": "Iklim dan lingkungan",
+    "year": 2023,
+    "methodology": "Diagnosis negara dan pemodelan skenario kebijakan",
+    "tags": [
+      "perubahan iklim",
+      "pembangunan",
+      "energi",
+      "transportasi",
+      "adaptasi",
+      "test-research-2026"
+    ]
+  },
+  {
+    "file": "03-pisa-indonesia-2022.pdf",
+    "title": "Hasil PISA 2022 untuk Indonesia",
+    "industry": "Pendidikan",
+    "year": 2023,
+    "methodology": "Asesmen internasional siswa berusia 15 tahun",
+    "tags": [
+      "pendidikan",
+      "PISA",
+      "literasi",
+      "matematika",
+      "sains",
+      "test-research-2026"
+    ]
+  },
+  {
+    "file": "04-sistem-pendidikan-indonesia.pdf",
+    "title": "Perkembangan dan Tantangan Sistem Pendidikan Indonesia",
+    "industry": "Pendidikan",
+    "year": 2020,
+    "methodology": "Laporan diagnostik sistem pendidikan dan tinjauan bukti",
+    "tags": [
+      "pendidikan",
+      "pembelajaran",
+      "guru",
+      "kesetaraan",
+      "kebijakan",
+      "test-research-2026"
+    ]
+  },
+  {
+    "file": "05-stunting-ski-2023.pdf",
+    "title": "Stunting Balita Indonesia dan Determinannya",
+    "industry": "Kesehatan dan gizi",
+    "year": 2024,
+    "methodology": "Survei Kesehatan Indonesia 2023 dan ringkasan indikator",
+    "tags": [
+      "stunting",
+      "gizi",
+      "balita",
+      "SKI",
+      "kesehatan ibu",
+      "test-research-2026"
+    ]
+  },
+  {
+    "file": "06-jkn-akses-kesehatan.pdf",
+    "title": "Jaminan Kesehatan dan Akses Pelayanan di Indonesia",
+    "industry": "Kesehatan",
+    "year": 2024,
+    "methodology": "SKI 2023; indikator kepemilikan jaminan dan penggunaan layanan",
+    "tags": [
+      "JKN",
+      "jaminan kesehatan",
+      "akses layanan",
+      "disabilitas",
+      "SKI",
+      "test-research-2026"
+    ]
+  },
+  {
+    "file": "07-kesehatan-jiwa-anak-muda.pdf",
+    "title": "Depresi pada Anak Muda di Indonesia",
+    "industry": "Kesehatan jiwa",
+    "year": 2024,
+    "methodology": "SKI 2023; MINI untuk gejala dalam dua minggu terakhir",
+    "tags": [
+      "depresi",
+      "remaja",
+      "kesehatan jiwa",
+      "SKI",
+      "MINI",
+      "test-research-2026"
+    ]
+  },
+  {
+    "file": "08-studi-inventori-tbc-2023-2024.pdf",
+    "title": "Studi Inventori TBC Indonesia 2023-2024",
+    "industry": "Kesehatan masyarakat",
+    "year": 2025,
+    "methodology": "Studi inventori nasional untuk mengukur under-reporting kasus TBC",
+    "tags": [
+      "TBC",
+      "tuberkulosis",
+      "surveilans",
+      "pelaporan kasus",
+      "WHO",
+      "test-research-2026"
+    ]
+  },
+  {
+    "file": "09-kesejahteraan-anak-indonesia.pdf",
+    "title": "Kesejahteraan Anak Indonesia: Kemajuan dan Kesenjangan",
+    "industry": "Kesejahteraan anak",
+    "year": 2025,
+    "methodology": "Snapshot kebijakan dari berbagai sumber data nasional dan laporan",
+    "tags": [
+      "anak",
+      "kesejahteraan",
+      "kemiskinan anak",
+      "pendidikan",
+      "kesehatan",
+      "test-research-2026"
+    ]
+  },
+  {
+    "file": "10-ekonomi-pangan-indonesia-2026.pdf",
+    "title": "Ekonomi Indonesia dan Sistem Pangan 2026",
+    "industry": "Ekonomi dan pangan",
+    "year": 2026,
+    "methodology": "Indonesia Economic Prospects; data resmi dan analisis staf World Bank",
+    "tags": [
+      "ekonomi",
+      "pangan",
+      "agrifood",
+      "lapangan kerja",
+      "produktivitas",
+      "test-research-2026"
+    ]
+  }
+]

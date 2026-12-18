@@ -1,0 +1,23 @@
+# PRD coverage
+
+This matrix separates implemented behavior from work that is still needed before the project can claim the PRD's full acceptance criteria. Core flows are built as a local proof of concept; quality targets that need a representative corpus or human reviewers are not claimed as met.
+
+| Module | State | Implemented | Remaining work |
+| --- | --- | --- | --- |
+| M01 Research Library (P0) | Core implemented | PDF signature/type/size/page checks, checksum duplicate detection, metadata, search and filters, pagination, status history, page-linked PDF preview, queued coordinated cleanup, admin-assigned per-document access during upload, and permission-filtered related documents ranked by shared industry, methodology, tags, and nearby year. | Per-document access lists cannot be edited after upload. Semantic/vector similarity is not included in related-document ranking. |
+| M02 AI Research Analyst (P0) | Core implemented | Single/multi-document RAG, session history, follow-up context, metadata/document filters, evidence snippets and page citations, helpful/not-helpful feedback, and uncertainty responses. | Dedicated query classification, decomposition, and robust query rewriting are not implemented. |
+| M03 Cross-Research Intelligence (P1) | Partial | Selected-report comparison, evidence-backed synthesis, selectable trend/conflict/research-gap analysis lenses, methodology limitations, and saved typed insights. | These lenses still need evaluation against a human-reviewed corpus and do not establish statistical trends. |
+| M04 Multimodal Document Intelligence (P1) | Partial | Docling structured JSON/Markdown, page provenance, table extraction, configurable OCR, parser fallback, page citations, and parser/chunker version capture. | Image/chart understanding and visual evidence extraction are not implemented. OCR and table quality still depend on source layout and representative-corpus review. |
+| M05 AI Report Studio (P1) | Core implemented | Executive summary, research brief, comparative report, findings, opportunity/risk drafts, editable content, and PDF/DOCX/PPTX exports with source references. | Export layout and citation retention still need review against real output examples. |
+| M06 RAG Evaluation Lab (P1) | Partial | Golden datasets, queued runs, adjustable top K/relevance threshold/context budget, per-question outputs, token/latency/model/parser metadata, human review, and comparison with another run on the same dataset. | Answer token F1 is a lexical proxy; retrieval metrics are document-level; faithfulness is not auto-scored. Chunk-size/overlap, embedding, reranker, and retrieval-mode experiments, and cost estimates are not implemented. |
+| M07 Enterprise Governance (P0) | Partial | Session authentication, role and workspace checks, document classification, provider routing restrictions, audit events, CSRF protection, upload limits, and untrusted-PDF prompt handling. Admin Console shows provider policy, service health, audit events, and workspace member role/status controls without exposing API keys. Last active admin cannot be removed. | Creating or inviting new user accounts, per-route quotas, and an organizational retention/restore process are not implemented. |
+| M08 Insight Dashboard and Research Explorer (P1) | Partial | Workspace totals/status, industry and methodology distributions, year timeline, tag-based topic counts, recent documents and insights, metadata-only dashboard questions, search, and saved insights. | Saved research collections are not implemented. Dashboard answers use recorded metadata only. |
+| M09 Research Workflow (P2) | Deferred | Report generation and comparison are available as separate user-started actions. | There is no durable multi-step workflow, per-step evidence trace, approval state, or export gate orchestrator. |
+
+## Validation status
+
+Frontend and backend type checks, lint, production builds, Python syntax compilation, and Docker Compose configuration validation are run as part of this handoff. No automated test suite or corpus evaluation is included here. The PRD's ingestion-success, citation-correctness, faithfulness, retrieval-relevance, latency, security-isolation, and recovery targets therefore remain unverified.
+
+## Data and provider boundary
+
+Ollama is the default generation and embedding provider. Gemini is optional and checked against document classifications before content is sent externally. `CONFIDENTIAL` and `HIGHLY_CONFIDENTIAL` are blocked from Gemini by policy. Real company reports still require the organization's data-residency and retention approval.
